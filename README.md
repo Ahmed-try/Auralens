@@ -189,4 +189,4 @@ This project is submitted as an academic Final Year Project. All rights reserved
 ## 👤 Author
 
 **Auralens FYP**  
-*Built with ❤️ for accessibility*
+Ahmed , Sarim, Azhar
