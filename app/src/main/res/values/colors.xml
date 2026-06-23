@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Brand primary -->
+    <color name="auralens_blue">#2196F3</color>
+    <color name="auralens_blue_dark">#1565C0</color>
+    <color name="auralens_blue_light">#4FC3F7</color>
+
+    <!-- Brand accent -->
+    <color name="auralens_gold">#FFB800</color>
+    <color name="auralens_purple">#AB47BC</color>
+    <color name="auralens_green">#69F0AE</color>
+    <color name="auralens_red">#FF5252</color>
+    <color name="auralens_orange">#FF6F00</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_dark">#0D0D1A</color>
+    <color name="bg_card">#1A1A2E</color>
+    <color name="bg_card_alt">#12122A</color>
+    <color name="bg_input">#2A2A2A</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="text_hint">#757575</color>
+    <color name="text_disabled">#555555</color>
+
+    <!-- Status -->
+    <color name="status_active">#69F0AE</color>
+    <color name="status_banned">#FF5252</color>
+    <color name="status_warning">#FFD740</color>
+    <color name="status_info">#4FC3F7</color>
+
+    <!-- Notification -->
+    <color name="notification_bg">#1A1A2E</color>
+</resources>

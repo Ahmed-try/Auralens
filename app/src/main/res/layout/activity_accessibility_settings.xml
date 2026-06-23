@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="#0D0D1A">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="8dp" android:paddingEnd="16dp" android:background="#12122A">
+        <ImageButton android:id="@+id/btnBack" android:layout_width="40dp" android:layout_height="40dp"
+            android:src="@drawable/ic_arrow_back" android:background="?attr/selectableItemBackgroundBorderless" android:tint="#FFFFFF"/>
+        <TextView android:text="Accessibility Settings" android:textColor="#FFFFFF" android:textSize="18sp"
+            android:textStyle="bold" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginStart="8dp"/>
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+
+            <!-- Voice Card -->
+            <androidx.cardview.widget.CardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginBottom="16dp"
+                app:cardBackgroundColor="#1A1A2E" app:cardCornerRadius="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+
+                    <TextView android:text="🔊 Voice Guidance"
+                        android:textColor="#4FC3F7" android:textSize="14sp" android:textStyle="bold"
+                        android:layout_marginBottom="12dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="10dp">
+                        <TextView android:text="Enable Voice Guidance" android:textColor="#FFFFFF" android:textSize="14sp"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <Switch android:id="@+id/switchVoiceGuidance" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:checked="true"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="10dp">
+                        <TextView android:text="Announce navigation start" android:textColor="#CCCCCC" android:textSize="13sp"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <Switch android:id="@+id/switchVoiceOnNavStart" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:checked="true"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+                        <TextView android:text="Announce detected objects" android:textColor="#CCCCCC" android:textSize="13sp"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <Switch android:id="@+id/switchVoiceOnDetection" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:checked="true"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+                        <TextView android:text="Speech Rate" android:textColor="#FFFFFF" android:textSize="13sp"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <TextView android:id="@+id/tvSpeechRateVal" android:text="1.0x" android:textColor="#4FC3F7"
+                            android:textSize="13sp" android:textStyle="bold"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    </LinearLayout>
+                    <com.google.android.material.slider.Slider android:id="@+id/sliderSpeechRate"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:valueFrom="50" android:valueTo="200" android:value="100" android:stepSize="10"
+                        android:layout_marginBottom="10dp"
+                        app:thumbColor="#4FC3F7" app:trackColorActive="#4FC3F7" app:trackColorInactive="#333333"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+                        <TextView android:text="Speech Pitch" android:textColor="#FFFFFF" android:textSize="13sp"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <TextView android:id="@+id/tvSpeechPitchVal" android:text="1.0x" android:textColor="#4FC3F7"
+                            android:textSize="13sp" android:textStyle="bold"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    </LinearLayout>
+                    <com.google.android.material.slider.Slider android:id="@+id/sliderSpeechPitch"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:valueFrom="50" android:valueTo="200" android:value="100" android:stepSize="10"
+                        android:layout_marginBottom="12dp"
+                        app:thumbColor="#4FC3F7" app:trackColorActive="#4FC3F7" app:trackColorInactive="#333333"/>
+
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnTestVoice"
+                        android:layout_width="match_parent" android:layout_height="44dp"
+                        android:text="▶ Test Voice"
+                        app:backgroundTint="#1A2A3A" app:strokeColor="#4FC3F7" app:strokeWidth="1dp" app:cornerRadius="10dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Haptic Card -->
+            <androidx.cardview.widget.CardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginBottom="16dp"
+                app:cardBackgroundColor="#1A1A2E" app:cardCornerRadius="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+
+                    <TextView android:text="📳 Haptic Feedback"
+                        android:textColor="#4FC3F7" android:textSize="14sp" android:textStyle="bold"
+                        android:layout_marginBottom="12dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="10dp">
+                        <TextView android:text="Enable Haptic Feedback" android:textColor="#FFFFFF" android:textSize="14sp"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <Switch android:id="@+id/switchHapticFeedback" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:checked="true"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="10dp">
+                        <TextView android:text="Vibrate on obstacle detected" android:textColor="#CCCCCC" android:textSize="13sp"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <Switch android:id="@+id/switchHapticOnObstacle" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:checked="true"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+                        <TextView android:text="Vibrate on navigation turn" android:textColor="#CCCCCC" android:textSize="13sp"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <Switch android:id="@+id/switchHapticOnTurn" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" android:checked="true"/>
+                    </LinearLayout>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+                        <TextView android:text="Vibration Intensity" android:textColor="#FFFFFF" android:textSize="13sp"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <TextView android:id="@+id/tvVibrationIntensityVal" android:text="100%"
+                            android:textColor="#4FC3F7" android:textSize="13sp" android:textStyle="bold"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                    </LinearLayout>
+                    <com.google.android.material.slider.Slider android:id="@+id/sliderVibrationIntensity"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:valueFrom="10" android:valueTo="100" android:value="100" android:stepSize="10"
+                        android:layout_marginBottom="12dp"
+                        app:thumbColor="#4FC3F7" app:trackColorActive="#4FC3F7" app:trackColorInactive="#333333"/>
+
+                    <com.google.android.material.button.MaterialButton android:id="@+id/btnTestHaptic"
+                        android:layout_width="match_parent" android:layout_height="44dp"
+                        android:text="📳 Test Haptic"
+                        app:backgroundTint="#1A2A3A" app:strokeColor="#4FC3F7" app:strokeWidth="1dp" app:cornerRadius="10dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Visual Card -->
+            <androidx.cardview.widget.CardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginBottom="16dp"
+                app:cardBackgroundColor="#1A1A2E" app:cardCornerRadius="12dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+
+                    <TextView android:text="👁 Visual"
+                        android:textColor="#4FC3F7" android:textSize="14sp" android:textStyle="bold"
+                        android:layout_marginBottom="12dp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="10dp">
+                        <TextView android:text="High Contrast UI" android:textColor="#FFFFFF" android:textSize="14sp"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <Switch android:id="@+id/switchHighContrast" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="10dp">
+                        <TextView android:text="Large Text" android:textColor="#FFFFFF" android:textSize="14sp"
+                            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"/>
+                        <Switch android:id="@+id/switchLargeText" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="horizontal" android:gravity="center_vertical">
+                        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                            android:layout_weight="1" android:orientation="vertical">
+                            <TextView android:text="Keep Screen On" android:textColor="#FFFFFF" android:textSize="14sp"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                            <TextView android:text="Prevents screen timeout during navigation"
+                                android:textColor="#888888" android:textSize="11sp"
+                                android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                        </LinearLayout>
+                        <Switch android:id="@+id/switchScreenAlwaysOn" android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnSaveAll"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:layout_marginBottom="24dp" android:text="✓ Save All Settings"
+                android:textSize="15sp" app:backgroundTint="#4FC3F7" app:cornerRadius="12dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

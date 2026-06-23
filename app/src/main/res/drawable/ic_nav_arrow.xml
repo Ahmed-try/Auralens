@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    ic_nav_arrow.xml
+    A simple upward-pointing navigation arrow.
+    Place in res/drawable/
+    The NavigationActivity rotates this ImageView to point toward the next waypoint.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Arrow shaft + head in one path, pointing UP (toward 12 o'clock) -->
+    <path
+        android:fillColor="#00CCFF"
+        android:pathData="
+            M48,4
+            L72,44
+            L58,44
+            L58,90
+            L38,90
+            L38,44
+            L24,44
+            Z
+        " />
+
+</vector>

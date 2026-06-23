@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#0D0D1A">
+
+    <!-- Logo card -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="130dp"
+        android:layout_height="130dp"
+        app:cardCornerRadius="28dp"
+        app:cardBackgroundColor="#2196F3"
+        app:cardElevation="16dp"
+        android:layout_marginBottom="28dp">
+
+        <ImageView
+            android:id="@+id/splashLogo"
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_ar_camera"
+            app:tint="#FFFFFF"
+            android:contentDescription="AuraLens logo"/>
+    </androidx.cardview.widget.CardView>
+
+    <!-- App name -->
+    <TextView
+        android:id="@+id/splashTitle"
+        android:text="AuraLens"
+        android:textColor="#FFFFFF"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.05"
+        android:layout_marginBottom="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Tagline -->
+    <TextView
+        android:id="@+id/splashSubtitle"
+        android:text="AR Navigation &amp; Assistance"
+        android:textColor="#AAAAAA"
+        android:textSize="15sp"
+        android:letterSpacing="0.08"
+        android:layout_marginBottom="60dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Loading indicator -->
+    <ProgressBar
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:indeterminateTint="#2196F3"
+        style="?android:attr/progressBarStyle"/>
+
+</LinearLayout>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1056073605939",
+    "project_id": "auralens-8642a",
+    "storage_bucket": "auralens-8642a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056073605939:android:fd06063a0086cff7441446",
+        "android_client_info": {
+          "package_name": "com.example.auralens"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWAFtaiwh84onkKz5ETzJlDtyIZt16swg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
